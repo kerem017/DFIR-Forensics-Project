@@ -1,0 +1,66 @@
+# DFIR Forensics Project - Python Bağımlılıkları
+# ================================================
+
+# Web Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# HTTP Client
+httpx>=0.24.0
+requests>=2.31.0
+
+# Security & Cryptography
+cryptography>=41.0.0
+
+# Cloud Providers (opsiyonel)
+boto3>=1.28.0  # AWS
+# azure-identity>=1.13.0  # Azure - uncomment if needed
+# azure-mgmt-monitor>=6.0.0  # Azure - uncomment if needed
+# google-cloud-logging>=3.6.0  # GCP - uncomment if needed
+
+# Network Analysis (opsiyonel)
+# scapy>=2.5.0  # Uncomment for live packet capture
+# pyshark>=0.6  # Uncomment for PCAP analysis
+
+# Report Generation
+jinja2>=3.1.0
+
+# Data Processing
+python-dateutil>=2.8.0
+orjson>=3.9.0
+
+# Logging
+python-json-logger>=2.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Validation
+email-validator>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+httpx>=0.24.0
+
+# Development
+black>=23.7.0
+isort>=5.12.0
+flake8>=6.1.0
+mypy>=1.5.0
+
+# Windows Event Log (Windows only)
+# pywin32>=306  # Uncomment on Windows systems
+
+# CLI
+click>=8.1.0
+rich>=13.5.0
+
+# Type Stubs
+types-requests>=2.31.0
+types-python-dateutil>=2.8.0

@@ -1,0 +1,574 @@
+{
+  "case_id": "CASE-2026-0114-191700",
+  "log_type": "syslog",
+  "collected_at": "2026-01-14T19:17:00.564321",
+  "total_records": 30,
+  "logs": [
+    {
+      "timestamp": "2026-01-14T18:44:48.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "user1 : 3 incorrect password attempts",
+      "raw_data": "<84>Jan 14 18:44:48 web-server-01 sudo: user1 : 3 incorrect password attempts",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "web-server-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo_failed",
+        "suspicious": true
+      },
+      "hash_value": "241cadac018bfbe5af3bbc71f85ca086623e43c65118d1318bf1595457b74d1c"
+    },
+    {
+      "timestamp": "2026-01-14T18:33:39.549535",
+      "source": "Syslog-app-server-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "type=ANOM_PROMISCUOUS msg=audit: device eth0 entered promiscuous mode",
+      "raw_data": "<84>Jan 14 18:33:39 app-server-01 auditd: type=ANOM_PROMISCUOUS msg=audit: device eth0 entered promiscuous mode",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "app-server-01",
+        "program": "auditd",
+        "demo_mode": true,
+        "event_type": "promiscuous_mode",
+        "suspicious": true
+      },
+      "hash_value": "29d61572217607180064386fdcdc8241c578e77688e243978663f989678b35eb"
+    },
+    {
+      "timestamp": "2026-01-14T17:29:05.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "cron",
+      "severity": "INFO",
+      "message": "CMD (/usr/local/bin/backup.sh)",
+      "raw_data": "<78>Jan 14 17:29:05 fw-01 cron: CMD (/usr/local/bin/backup.sh)",
+      "metadata": {
+        "facility": "cron",
+        "facility_num": 9,
+        "severity_num": 6,
+        "hostname": "fw-01",
+        "program": "cron",
+        "demo_mode": true,
+        "event_type": "cron_job"
+      },
+      "hash_value": "162f464b349548633808d38038a7eb4a0a12058596f5015bc9063c8c30b33492"
+    },
+    {
+      "timestamp": "2026-01-14T17:14:55.549535",
+      "source": "Syslog-ids-01",
+      "event_type": "local0",
+      "severity": "NOTICE",
+      "message": "Ban 203.0.113.50",
+      "raw_data": "<133>Jan 14 17:14:55 ids-01 fail2ban: Ban 203.0.113.50",
+      "metadata": {
+        "facility": "local0",
+        "facility_num": 16,
+        "severity_num": 5,
+        "hostname": "ids-01",
+        "program": "fail2ban",
+        "demo_mode": true,
+        "event_type": "fail2ban_ban",
+        "banned_ip": "203.0.113.50"
+      },
+      "hash_value": "1502317cc0256c5a67174b06657e68d40e69b4709936c425810972b28372c1df"
+    },
+    {
+      "timestamp": "2026-01-14T15:40:42.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "auth",
+      "severity": "WARNING",
+      "message": "Failed password for invalid user admin from 10.0.0.99 port 44567",
+      "raw_data": "<36>Jan 14 15:40:42 web-server-01 sshd: Failed password for invalid user admin from 10.0.0.99 port 44567",
+      "metadata": {
+        "facility": "auth",
+        "facility_num": 4,
+        "severity_num": 4,
+        "hostname": "web-server-01",
+        "program": "sshd",
+        "demo_mode": true,
+        "event_type": "ssh_login",
+        "status": "failed",
+        "suspicious": true
+      },
+      "hash_value": "6c41e507e7d59c66c6005d7d3fd8ba353c128684e931a92a5bfc655cc26fb10d"
+    },
+    {
+      "timestamp": "2026-01-14T14:08:55.549535",
+      "source": "Syslog-ids-01",
+      "event_type": "kern",
+      "severity": "WARNING",
+      "message": "TCP: Possible SYN flooding on port 80. Sending cookies.",
+      "raw_data": "<4>Jan 14 14:08:55 ids-01 kernel: TCP: Possible SYN flooding on port 80. Sending cookies.",
+      "metadata": {
+        "facility": "kern",
+        "facility_num": 0,
+        "severity_num": 4,
+        "hostname": "ids-01",
+        "program": "kernel",
+        "demo_mode": true,
+        "event_type": "syn_flood",
+        "suspicious": true
+      },
+      "hash_value": "a6bde1b5d6190cbb4d3dddcecc5b4ae8d6149e196b4833cd1c92205ab538fa30"
+    },
+    {
+      "timestamp": "2026-01-14T13:55:07.549535",
+      "source": "Syslog-ids-01",
+      "event_type": "local0",
+      "severity": "NOTICE",
+      "message": "Ban 203.0.113.50",
+      "raw_data": "<133>Jan 14 13:55:07 ids-01 fail2ban: Ban 203.0.113.50",
+      "metadata": {
+        "facility": "local0",
+        "facility_num": 16,
+        "severity_num": 5,
+        "hostname": "ids-01",
+        "program": "fail2ban",
+        "demo_mode": true,
+        "event_type": "fail2ban_ban",
+        "banned_ip": "203.0.113.50"
+      },
+      "hash_value": "f317dcced52fbc4a5570209a3d022032b6e81e7c8df12f43f6af8f415d383f68"
+    },
+    {
+      "timestamp": "2026-01-14T13:40:28.549535",
+      "source": "Syslog-ids-01",
+      "event_type": "authpriv",
+      "severity": "NOTICE",
+      "message": "user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "raw_data": "<85>Jan 14 13:40:28 ids-01 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 5,
+        "hostname": "ids-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo",
+        "command": "/bin/bash"
+      },
+      "hash_value": "14d447f93f37add1019ae988088d3e77cac667ccd22803f54ecd6f8e3f892d71"
+    },
+    {
+      "timestamp": "2026-01-14T13:00:13.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "cron",
+      "severity": "INFO",
+      "message": "CMD (/usr/local/bin/backup.sh)",
+      "raw_data": "<78>Jan 14 13:00:13 fw-01 cron: CMD (/usr/local/bin/backup.sh)",
+      "metadata": {
+        "facility": "cron",
+        "facility_num": 9,
+        "severity_num": 6,
+        "hostname": "fw-01",
+        "program": "cron",
+        "demo_mode": true,
+        "event_type": "cron_job"
+      },
+      "hash_value": "c9962abfbf4673cb9fe662cd1559352a1a660eb8e51f4374f5c6b4cd16198725"
+    },
+    {
+      "timestamp": "2026-01-14T12:55:06.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "daemon",
+      "severity": "ERROR",
+      "message": "client denied by server configuration: /etc/passwd",
+      "raw_data": "<27>Jan 14 12:55:06 web-server-01 apache2: client denied by server configuration: /etc/passwd",
+      "metadata": {
+        "facility": "daemon",
+        "facility_num": 3,
+        "severity_num": 3,
+        "hostname": "web-server-01",
+        "program": "apache2",
+        "demo_mode": true,
+        "event_type": "directory_traversal",
+        "suspicious": true
+      },
+      "hash_value": "2989659fd9e872120fdae3ef76a333d4cada2f007fb41b235d5acdd4058f96cf"
+    },
+    {
+      "timestamp": "2026-01-14T11:26:05.549535",
+      "source": "Syslog-db-server-01",
+      "event_type": "auth",
+      "severity": "WARNING",
+      "message": "Failed password for invalid user admin from 10.0.0.99 port 44567",
+      "raw_data": "<36>Jan 14 11:26:05 db-server-01 sshd: Failed password for invalid user admin from 10.0.0.99 port 44567",
+      "metadata": {
+        "facility": "auth",
+        "facility_num": 4,
+        "severity_num": 4,
+        "hostname": "db-server-01",
+        "program": "sshd",
+        "demo_mode": true,
+        "event_type": "ssh_login",
+        "status": "failed",
+        "suspicious": true
+      },
+      "hash_value": "90f56350c64bb0b22a9132e0cc00db097033d105555835bb1c10d6564764391b"
+    },
+    {
+      "timestamp": "2026-01-14T10:50:07.549535",
+      "source": "Syslog-ids-01",
+      "event_type": "cron",
+      "severity": "INFO",
+      "message": "CMD (/usr/local/bin/backup.sh)",
+      "raw_data": "<78>Jan 14 10:50:07 ids-01 cron: CMD (/usr/local/bin/backup.sh)",
+      "metadata": {
+        "facility": "cron",
+        "facility_num": 9,
+        "severity_num": 6,
+        "hostname": "ids-01",
+        "program": "cron",
+        "demo_mode": true,
+        "event_type": "cron_job"
+      },
+      "hash_value": "9decf2d89c72d88515f5747f45ea4863008d13362faa0deeabc980d11ea9813c"
+    },
+    {
+      "timestamp": "2026-01-14T09:22:12.549535",
+      "source": "Syslog-app-server-01",
+      "event_type": "authpriv",
+      "severity": "NOTICE",
+      "message": "type=USER_CMD msg=audit(1705252200.123:456): user \"admin\" executed \"/usr/bin/passwd root\"",
+      "raw_data": "<85>Jan 14 09:22:12 app-server-01 auditd: type=USER_CMD msg=audit(1705252200.123:456): user \"admin\" executed \"/usr/bin/passwd root\"",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 5,
+        "hostname": "app-server-01",
+        "program": "auditd",
+        "demo_mode": true,
+        "event_type": "audit_cmd",
+        "suspicious": true
+      },
+      "hash_value": "3f4bcb7c3579efe8df880105cf56cab4ddfd4b65625b173c5b9c38228f8d0124"
+    },
+    {
+      "timestamp": "2026-01-14T08:24:15.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "cron",
+      "severity": "INFO",
+      "message": "CMD (/usr/local/bin/backup.sh)",
+      "raw_data": "<78>Jan 14 08:24:15 web-server-01 cron: CMD (/usr/local/bin/backup.sh)",
+      "metadata": {
+        "facility": "cron",
+        "facility_num": 9,
+        "severity_num": 6,
+        "hostname": "web-server-01",
+        "program": "cron",
+        "demo_mode": true,
+        "event_type": "cron_job"
+      },
+      "hash_value": "07fa7fcd90d3ce71c8850f491a197eaf0a9f6021c6d7388c8b0b55bd54d34af8"
+    },
+    {
+      "timestamp": "2026-01-14T08:19:27.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "daemon",
+      "severity": "WARNING",
+      "message": "limiting requests, excess: 100.120 by zone",
+      "raw_data": "<28>Jan 14 08:19:27 fw-01 nginx: limiting requests, excess: 100.120 by zone",
+      "metadata": {
+        "facility": "daemon",
+        "facility_num": 3,
+        "severity_num": 4,
+        "hostname": "fw-01",
+        "program": "nginx",
+        "demo_mode": true,
+        "event_type": "rate_limit",
+        "suspicious": true
+      },
+      "hash_value": "bc9f8ec14cb269a9be6caebb83cbd4d02b7ef7cdcbaf11159a23167f89f7f576"
+    },
+    {
+      "timestamp": "2026-01-14T07:23:03.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "authpriv",
+      "severity": "NOTICE",
+      "message": "user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "raw_data": "<85>Jan 14 07:23:03 fw-01 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 5,
+        "hostname": "fw-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo",
+        "command": "/bin/bash"
+      },
+      "hash_value": "32a35a409612ec41b6c8e431819f167f479094b912e79746d0bacbf98b4e594b"
+    },
+    {
+      "timestamp": "2026-01-14T06:47:50.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "user1 : 3 incorrect password attempts",
+      "raw_data": "<84>Jan 14 06:47:50 fw-01 sudo: user1 : 3 incorrect password attempts",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "fw-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo_failed",
+        "suspicious": true
+      },
+      "hash_value": "41b3eb9b58ff915918808927dcac2964564091b304c83d76a8d88a44717aac57"
+    },
+    {
+      "timestamp": "2026-01-14T06:43:41.549535",
+      "source": "Syslog-db-server-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "user1 : 3 incorrect password attempts",
+      "raw_data": "<84>Jan 14 06:43:41 db-server-01 sudo: user1 : 3 incorrect password attempts",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "db-server-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo_failed",
+        "suspicious": true
+      },
+      "hash_value": "66f5cb881e8433a51a85f7b4565d0b4dfacc4feb16bdb69e6c5e1e5af79b12f3"
+    },
+    {
+      "timestamp": "2026-01-14T05:43:23.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "daemon",
+      "severity": "ERROR",
+      "message": "client denied by server configuration: /etc/passwd",
+      "raw_data": "<27>Jan 14 05:43:23 fw-01 apache2: client denied by server configuration: /etc/passwd",
+      "metadata": {
+        "facility": "daemon",
+        "facility_num": 3,
+        "severity_num": 3,
+        "hostname": "fw-01",
+        "program": "apache2",
+        "demo_mode": true,
+        "event_type": "directory_traversal",
+        "suspicious": true
+      },
+      "hash_value": "76f75bb52abc7b426798576fee4a4df5e60a6b9e75cb2d29c9268227216b6051"
+    },
+    {
+      "timestamp": "2026-01-14T05:35:02.549535",
+      "source": "Syslog-app-server-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "type=ANOM_PROMISCUOUS msg=audit: device eth0 entered promiscuous mode",
+      "raw_data": "<84>Jan 14 05:35:02 app-server-01 auditd: type=ANOM_PROMISCUOUS msg=audit: device eth0 entered promiscuous mode",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "app-server-01",
+        "program": "auditd",
+        "demo_mode": true,
+        "event_type": "promiscuous_mode",
+        "suspicious": true
+      },
+      "hash_value": "b69ef7cb7f25dbb51224f85c14deb234e0ff8413fc0ed914e81f6a0ef0859a4d"
+    },
+    {
+      "timestamp": "2026-01-14T05:32:17.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "daemon",
+      "severity": "WARNING",
+      "message": "limiting requests, excess: 100.120 by zone",
+      "raw_data": "<28>Jan 14 05:32:17 web-server-01 nginx: limiting requests, excess: 100.120 by zone",
+      "metadata": {
+        "facility": "daemon",
+        "facility_num": 3,
+        "severity_num": 4,
+        "hostname": "web-server-01",
+        "program": "nginx",
+        "demo_mode": true,
+        "event_type": "rate_limit",
+        "suspicious": true
+      },
+      "hash_value": "82abf051fab425ec1b740af8916392fd7d3790367f86636e37b81e6c3b3f12ac"
+    },
+    {
+      "timestamp": "2026-01-14T04:41:39.549535",
+      "source": "Syslog-app-server-01",
+      "event_type": "authpriv",
+      "severity": "WARNING",
+      "message": "user1 : 3 incorrect password attempts",
+      "raw_data": "<84>Jan 14 04:41:39 app-server-01 sudo: user1 : 3 incorrect password attempts",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 4,
+        "hostname": "app-server-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo_failed",
+        "suspicious": true
+      },
+      "hash_value": "be6d2a70023214fa6f0c76cd698824329ef80d13df984fffa32c09b0ebf95da8"
+    },
+    {
+      "timestamp": "2026-01-14T01:50:27.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "auth",
+      "severity": "CRITICAL",
+      "message": "Disconnecting: Too many authentication failures for root",
+      "raw_data": "<34>Jan 14 01:50:27 fw-01 sshd: Disconnecting: Too many authentication failures for root",
+      "metadata": {
+        "facility": "auth",
+        "facility_num": 4,
+        "severity_num": 2,
+        "hostname": "fw-01",
+        "program": "sshd",
+        "demo_mode": true,
+        "event_type": "brute_force",
+        "suspicious": true
+      },
+      "hash_value": "c7d16f8c2863cbed44ad249babe9f4f5b760946236063f76ac14733546fd580f"
+    },
+    {
+      "timestamp": "2026-01-14T01:18:54.549535",
+      "source": "Syslog-db-server-01",
+      "event_type": "cron",
+      "severity": "INFO",
+      "message": "CMD (/usr/local/bin/backup.sh)",
+      "raw_data": "<78>Jan 14 01:18:54 db-server-01 cron: CMD (/usr/local/bin/backup.sh)",
+      "metadata": {
+        "facility": "cron",
+        "facility_num": 9,
+        "severity_num": 6,
+        "hostname": "db-server-01",
+        "program": "cron",
+        "demo_mode": true,
+        "event_type": "cron_job"
+      },
+      "hash_value": "08dd1f4acb6ea827bc421f7cd01da00bbc9c6ccded3ef23ce92e1a1199cc30a2"
+    },
+    {
+      "timestamp": "2026-01-14T00:36:32.549535",
+      "source": "Syslog-web-server-01",
+      "event_type": "daemon",
+      "severity": "ERROR",
+      "message": "client denied by server configuration: /etc/passwd",
+      "raw_data": "<27>Jan 14 00:36:32 web-server-01 apache2: client denied by server configuration: /etc/passwd",
+      "metadata": {
+        "facility": "daemon",
+        "facility_num": 3,
+        "severity_num": 3,
+        "hostname": "web-server-01",
+        "program": "apache2",
+        "demo_mode": true,
+        "event_type": "directory_traversal",
+        "suspicious": true
+      },
+      "hash_value": "6c8af0a5bae2d976e4565a1dc8d5e57ab23662468024a91094c85749696461da"
+    },
+    {
+      "timestamp": "2026-01-13T22:23:39.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "kern",
+      "severity": "ERROR",
+      "message": "Out of memory: Kill process 1234 (apache2) score 900",
+      "raw_data": "<3>Jan 13 22:23:39 fw-01 kernel: Out of memory: Kill process 1234 (apache2) score 900",
+      "metadata": {
+        "facility": "kern",
+        "facility_num": 0,
+        "severity_num": 3,
+        "hostname": "fw-01",
+        "program": "kernel",
+        "demo_mode": true,
+        "event_type": "oom_killer"
+      },
+      "hash_value": "9093b9a10281155debabfa970f99a11a47dd03c354679d1ecaa34a13483a2c76"
+    },
+    {
+      "timestamp": "2026-01-13T22:01:14.549535",
+      "source": "Syslog-app-server-01",
+      "event_type": "auth",
+      "severity": "INFO",
+      "message": "Accepted publickey for user1 from 192.168.1.50 port 52341",
+      "raw_data": "<38>Jan 13 22:01:14 app-server-01 sshd: Accepted publickey for user1 from 192.168.1.50 port 52341",
+      "metadata": {
+        "facility": "auth",
+        "facility_num": 4,
+        "severity_num": 6,
+        "hostname": "app-server-01",
+        "program": "sshd",
+        "demo_mode": true,
+        "event_type": "ssh_login",
+        "status": "success"
+      },
+      "hash_value": "19611486f1dd8aa314bc6a81507765db5eadb92a4f715435d5013b6b67d1c13e"
+    },
+    {
+      "timestamp": "2026-01-13T21:56:38.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "auth",
+      "severity": "INFO",
+      "message": "Accepted publickey for user1 from 192.168.1.50 port 52341",
+      "raw_data": "<38>Jan 13 21:56:38 fw-01 sshd: Accepted publickey for user1 from 192.168.1.50 port 52341",
+      "metadata": {
+        "facility": "auth",
+        "facility_num": 4,
+        "severity_num": 6,
+        "hostname": "fw-01",
+        "program": "sshd",
+        "demo_mode": true,
+        "event_type": "ssh_login",
+        "status": "success"
+      },
+      "hash_value": "9b394d9480f93d2204a7ed139d8b7c37e19297dde31b4e58ec2fddd814a8c419"
+    },
+    {
+      "timestamp": "2026-01-13T21:55:00.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "authpriv",
+      "severity": "NOTICE",
+      "message": "user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "raw_data": "<85>Jan 13 21:55:00 fw-01 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 5,
+        "hostname": "fw-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo",
+        "command": "/bin/bash"
+      },
+      "hash_value": "712018926b77e96377de82af2a0b9d8ed405525a10f90b5578f151c214d6ade4"
+    },
+    {
+      "timestamp": "2026-01-13T19:30:48.549535",
+      "source": "Syslog-fw-01",
+      "event_type": "authpriv",
+      "severity": "NOTICE",
+      "message": "user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "raw_data": "<85>Jan 13 19:30:48 fw-01 sudo: user1 : TTY=pts/0 ; PWD=/home/user1 ; COMMAND=/bin/bash",
+      "metadata": {
+        "facility": "authpriv",
+        "facility_num": 10,
+        "severity_num": 5,
+        "hostname": "fw-01",
+        "program": "sudo",
+        "demo_mode": true,
+        "event_type": "sudo",
+        "command": "/bin/bash"
+      },
+      "hash_value": "04db8c9a8a33da70e2cf715e7dca1ac14905cdc299ef7fe247a187652d554594"
+    }
+  ]
+}

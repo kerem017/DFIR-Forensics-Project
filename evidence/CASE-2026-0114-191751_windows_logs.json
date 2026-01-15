@@ -1,0 +1,857 @@
+{
+  "case_id": "CASE-2026-0114-191751",
+  "log_type": "windows",
+  "collected_at": "2026-01-14T19:17:51.425823",
+  "total_records": 50,
+  "logs": [
+    {
+      "timestamp": "2026-01-14T18:58:16.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-7045",
+      "severity": "ERROR",
+      "message": "Yeni servis kuruldu: Şüpheli: Yeni servis kuruldu",
+      "raw_data": "{'service_name': 'UpdateService', 'service_path': 'C:\\\\Temp\\\\svc.exe'}",
+      "metadata": {
+        "event_id": 7045,
+        "log_name": "Security",
+        "demo_mode": true,
+        "service_name": "UpdateService",
+        "service_path": "C:\\Temp\\svc.exe"
+      },
+      "hash_value": "e8c32dc6fd49bb9f2f58a1a4d17eac59e28f481ce537c41a86b26503b0b3a320"
+    },
+    {
+      "timestamp": "2026-01-14T18:41:49.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "INFO",
+      "message": "Yeni işlem oluşturuldu: Yeni işlem başlatıldı",
+      "raw_data": "{'process': 'cmd.exe', 'parent': 'explorer.exe', 'user': 'admin'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "cmd.exe",
+        "parent": "explorer.exe",
+        "user": "admin"
+      },
+      "hash_value": "c946ad7222dbc044b4fde7d54bb9f05df523ee58d89813d7351519ec8ebf1b3d"
+    },
+    {
+      "timestamp": "2026-01-14T18:27:11.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "2e0cc16a784ee0943c4af7f18749cec87e85ee1112f5b12c5787eec547afd85d"
+    },
+    {
+      "timestamp": "2026-01-14T18:16:14.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "ce6f2cbeab732af4d24df5a39c490785a3c496f9f7e067db786a5b38aa9f1f79"
+    },
+    {
+      "timestamp": "2026-01-14T18:09:44.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "83e5e05a2063068aef7f0b46d73ca9c9f2edb5d5a1ec3d35a033a38d70b2143e"
+    },
+    {
+      "timestamp": "2026-01-14T17:46:23.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "9f77988e9e462a996ddcd56049f9bed6f2c63b6e07ad74852b8cbf23eb0bfd12"
+    },
+    {
+      "timestamp": "2026-01-14T17:46:23.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4740",
+      "severity": "WARNING",
+      "message": "Kullanıcı hesabı kilitlendi: Kullanıcı hesabı kilitlendi",
+      "raw_data": "{'locked_user': 'john.doe', 'reason': 'Çok fazla yanlış şifre'}",
+      "metadata": {
+        "event_id": 4740,
+        "log_name": "Security",
+        "demo_mode": true,
+        "locked_user": "john.doe",
+        "reason": "Çok fazla yanlış şifre"
+      },
+      "hash_value": "2b1072bc9d59b6f21ed5517150f92a7bb1f90565de580056245d098031c0ff98"
+    },
+    {
+      "timestamp": "2026-01-14T17:08:52.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4624",
+      "severity": "INFO",
+      "message": "Başarılı oturum açma: Kullanıcı başarıyla oturum açtı",
+      "raw_data": "{'user': 'admin', 'logon_type': 2, 'ip_address': '192.168.1.100'}",
+      "metadata": {
+        "event_id": 4624,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "logon_type": 2,
+        "ip_address": "192.168.1.100"
+      },
+      "hash_value": "9cb012cbbdbc969a94cc10df1c22910f35f4f56c20ce4bee58e1603b3980a44d"
+    },
+    {
+      "timestamp": "2026-01-14T16:56:15.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "INFO",
+      "message": "Yeni işlem oluşturuldu: Yeni işlem başlatıldı",
+      "raw_data": "{'process': 'cmd.exe', 'parent': 'explorer.exe', 'user': 'admin'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "cmd.exe",
+        "parent": "explorer.exe",
+        "user": "admin"
+      },
+      "hash_value": "74a358a8634153ec4740786161ef2eba907be838dd5ff3750d5e596662c4648d"
+    },
+    {
+      "timestamp": "2026-01-14T16:53:22.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "e05639f2786242bd6767ba5b7fa3b5de7c4460465452f6ba2c6e24850d826db2"
+    },
+    {
+      "timestamp": "2026-01-14T16:23:19.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "5bc08102a49b59626dc22f5e0ad59f5944c4e24bdcaef097f99232e8c82035fc"
+    },
+    {
+      "timestamp": "2026-01-14T15:34:34.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-7045",
+      "severity": "ERROR",
+      "message": "Yeni servis kuruldu: Şüpheli: Yeni servis kuruldu",
+      "raw_data": "{'service_name': 'UpdateService', 'service_path': 'C:\\\\Temp\\\\svc.exe'}",
+      "metadata": {
+        "event_id": 7045,
+        "log_name": "Security",
+        "demo_mode": true,
+        "service_name": "UpdateService",
+        "service_path": "C:\\Temp\\svc.exe"
+      },
+      "hash_value": "fb85a7eef94fd79fbf6e27187cf1c20dea8b291d5a7ed8124fb78613a18e395c"
+    },
+    {
+      "timestamp": "2026-01-14T15:02:23.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "3b4381dd459111049359bb5ec4bcd4a524c6f6bc7ef42c067a855e6c9fb0b206"
+    },
+    {
+      "timestamp": "2026-01-14T14:41:40.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "b215ad85c32c0e0fc2e29ecd91018b322378914ac3127138d10e631434b5709f"
+    },
+    {
+      "timestamp": "2026-01-14T14:28:21.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4740",
+      "severity": "WARNING",
+      "message": "Kullanıcı hesabı kilitlendi: Kullanıcı hesabı kilitlendi",
+      "raw_data": "{'locked_user': 'john.doe', 'reason': 'Çok fazla yanlış şifre'}",
+      "metadata": {
+        "event_id": 4740,
+        "log_name": "Security",
+        "demo_mode": true,
+        "locked_user": "john.doe",
+        "reason": "Çok fazla yanlış şifre"
+      },
+      "hash_value": "8b1a08995f8cbb32710663731c2894eef531e1867168c6f66cd0cf41bc9ea1c9"
+    },
+    {
+      "timestamp": "2026-01-14T13:29:41.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "ERROR",
+      "message": "Yeni işlem oluşturuldu: Şüpheli: PowerShell encoded komutu",
+      "raw_data": "{'process': 'powershell.exe', 'command_line': '-enc JABjAGwA...', 'user': 'system'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "powershell.exe",
+        "command_line": "-enc JABjAGwA...",
+        "user": "system"
+      },
+      "hash_value": "fcd64344c02963502dfde42a073e6336112cdf72b1e11c72299223afd383bb84"
+    },
+    {
+      "timestamp": "2026-01-14T13:25:19.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "837b74ac187c3d72b79dc3173db269fb6f3bd4205172bc3a3051c66a89966d14"
+    },
+    {
+      "timestamp": "2026-01-14T13:19:01.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "d6115106dcd063e2a724b94d08532a4b3e7d912593be4f65ce4a57ca748308a8"
+    },
+    {
+      "timestamp": "2026-01-14T12:34:59.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4720",
+      "severity": "INFO",
+      "message": "Kullanıcı hesabı oluşturuldu: Yeni kullanıcı hesabı oluşturuldu",
+      "raw_data": "{'new_user': 'testuser', 'created_by': 'admin'}",
+      "metadata": {
+        "event_id": 4720,
+        "log_name": "Security",
+        "demo_mode": true,
+        "new_user": "testuser",
+        "created_by": "admin"
+      },
+      "hash_value": "a3728827d123aa1da46a84874a0e9edf61c2deeb5538cd85b4f9c9118ba1042a"
+    },
+    {
+      "timestamp": "2026-01-14T12:34:18.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "0c06d50c26a6cb29412fe15aa5c248e3db473a7b9634238b71f6058326581dab"
+    },
+    {
+      "timestamp": "2026-01-14T12:20:04.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "e1015c7be8c60809164080396b9a72a5563b6f9f640e1d3cb10444e5d122870a"
+    },
+    {
+      "timestamp": "2026-01-14T10:53:59.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "6369aa2abaad61c882f05ad5aaca2993657a150faedc52b6b29b14951e5080ae"
+    },
+    {
+      "timestamp": "2026-01-14T10:45:47.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "ERROR",
+      "message": "Yeni işlem oluşturuldu: Şüpheli: PowerShell encoded komutu",
+      "raw_data": "{'process': 'powershell.exe', 'command_line': '-enc JABjAGwA...', 'user': 'system'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "powershell.exe",
+        "command_line": "-enc JABjAGwA...",
+        "user": "system"
+      },
+      "hash_value": "ec98bffdcf2f197fa659c30b035b9b05ca881ad98e54e31424f6b5c4653fc5f5"
+    },
+    {
+      "timestamp": "2026-01-14T10:18:51.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "969c13b66ffc125b1947f08d2c2ded6a935de2a611aae9c335b256152098476b"
+    },
+    {
+      "timestamp": "2026-01-14T10:16:14.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "5b80d20688fbf6fc3bdcf00730c1aea5a0f647fc254f3af53e31b0ab7a8be1f0"
+    },
+    {
+      "timestamp": "2026-01-14T10:05:39.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "INFO",
+      "message": "Yeni işlem oluşturuldu: Yeni işlem başlatıldı",
+      "raw_data": "{'process': 'cmd.exe', 'parent': 'explorer.exe', 'user': 'admin'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "cmd.exe",
+        "parent": "explorer.exe",
+        "user": "admin"
+      },
+      "hash_value": "8f5b072c6aa257e0b1be67c0639830ed1a02ceb4e99cbfdd1319a3de35ec0fbc"
+    },
+    {
+      "timestamp": "2026-01-14T09:52:39.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "ERROR",
+      "message": "Yeni işlem oluşturuldu: Şüpheli: PowerShell encoded komutu",
+      "raw_data": "{'process': 'powershell.exe', 'command_line': '-enc JABjAGwA...', 'user': 'system'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "powershell.exe",
+        "command_line": "-enc JABjAGwA...",
+        "user": "system"
+      },
+      "hash_value": "1e9f7b3525525010074b3bf92b464b54427e6bd179a7bd7f0356421c9e954e36"
+    },
+    {
+      "timestamp": "2026-01-14T09:37:46.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "WARNING",
+      "message": "Başarısız oturum açma: Başarısız oturum açma denemesi",
+      "raw_data": "{'user': 'admin', 'failure_reason': 'Yanlış şifre', 'ip_address': '10.0.0.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "failure_reason": "Yanlış şifre",
+        "ip_address": "10.0.0.50"
+      },
+      "hash_value": "b2c710506dc864a83a492a417b5f7ba431dc168f3af5a02b9549850556d8903b"
+    },
+    {
+      "timestamp": "2026-01-14T09:13:00.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-5140",
+      "severity": "INFO",
+      "message": "Ağ paylaşımına erişildi: Ağ paylaşımına erişildi",
+      "raw_data": "{'share_name': '\\\\\\\\server\\\\files', 'user': 'user1'}",
+      "metadata": {
+        "event_id": 5140,
+        "log_name": "Security",
+        "demo_mode": true,
+        "share_name": "\\\\server\\files",
+        "user": "user1"
+      },
+      "hash_value": "7fc84023fd486d6da4c362383877e4d3a03e15a99991eca57c69b7b86e9a928f"
+    },
+    {
+      "timestamp": "2026-01-14T08:20:50.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "ERROR",
+      "message": "Yeni işlem oluşturuldu: Şüpheli: PowerShell encoded komutu",
+      "raw_data": "{'process': 'powershell.exe', 'command_line': '-enc JABjAGwA...', 'user': 'system'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "powershell.exe",
+        "command_line": "-enc JABjAGwA...",
+        "user": "system"
+      },
+      "hash_value": "f8e878750163a06ca2c2f87893eeb0aa0e10086a202c1acc9c8025d735a671c1"
+    },
+    {
+      "timestamp": "2026-01-14T07:22:38.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "INFO",
+      "message": "Yeni işlem oluşturuldu: Yeni işlem başlatıldı",
+      "raw_data": "{'process': 'cmd.exe', 'parent': 'explorer.exe', 'user': 'admin'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "cmd.exe",
+        "parent": "explorer.exe",
+        "user": "admin"
+      },
+      "hash_value": "d9fe6c8dc7808ed6edc81c09598d137c349563e6a96a1cf1f8c99c5440b5bf9a"
+    },
+    {
+      "timestamp": "2026-01-14T05:51:32.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4740",
+      "severity": "WARNING",
+      "message": "Kullanıcı hesabı kilitlendi: Kullanıcı hesabı kilitlendi",
+      "raw_data": "{'locked_user': 'john.doe', 'reason': 'Çok fazla yanlış şifre'}",
+      "metadata": {
+        "event_id": 4740,
+        "log_name": "Security",
+        "demo_mode": true,
+        "locked_user": "john.doe",
+        "reason": "Çok fazla yanlış şifre"
+      },
+      "hash_value": "9bf358363e0c29b9b97d1d2959ad7baf52f562dcdd205d3cc0c481eaec227b92"
+    },
+    {
+      "timestamp": "2026-01-14T05:20:12.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4624",
+      "severity": "INFO",
+      "message": "Başarılı oturum açma: Kullanıcı başarıyla oturum açtı",
+      "raw_data": "{'user': 'admin', 'logon_type': 2, 'ip_address': '192.168.1.100'}",
+      "metadata": {
+        "event_id": 4624,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "logon_type": 2,
+        "ip_address": "192.168.1.100"
+      },
+      "hash_value": "0a15836b83cec38864cd6e2859b10b459122ec1380d2ce3c201827497f1c04a5"
+    },
+    {
+      "timestamp": "2026-01-14T05:10:44.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "aa78bdc9ec15f9fce13408362517eaa678d799f9c9db8d824590d4eb73bc24ce"
+    },
+    {
+      "timestamp": "2026-01-14T04:36:45.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "0d5fe5344c3a3d345e30e8dec19fe2038845234edb0bc51f54d186800516168e"
+    },
+    {
+      "timestamp": "2026-01-14T04:34:56.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4740",
+      "severity": "WARNING",
+      "message": "Kullanıcı hesabı kilitlendi: Kullanıcı hesabı kilitlendi",
+      "raw_data": "{'locked_user': 'john.doe', 'reason': 'Çok fazla yanlış şifre'}",
+      "metadata": {
+        "event_id": 4740,
+        "log_name": "Security",
+        "demo_mode": true,
+        "locked_user": "john.doe",
+        "reason": "Çok fazla yanlış şifre"
+      },
+      "hash_value": "9e35f0b67a1f3519a2e985fbc7f54f64e64789667c3acf4debaf1471c9743123"
+    },
+    {
+      "timestamp": "2026-01-14T03:57:21.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4672",
+      "severity": "WARNING",
+      "message": "Özel ayrıcalıklar atandı: Yönetici ayrıcalıkları atandı",
+      "raw_data": "{'user': 'newadmin', 'privileges': ['SeDebugPrivilege', 'SeBackupPrivilege']}",
+      "metadata": {
+        "event_id": 4672,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "newadmin",
+        "privileges": [
+          "SeDebugPrivilege",
+          "SeBackupPrivilege"
+        ]
+      },
+      "hash_value": "b62193e0ef7d4ffc259872b2a91d8f2f0fa1690fa5738de250298248051db7dd"
+    },
+    {
+      "timestamp": "2026-01-14T03:06:58.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "9aaa3c605fd5affa7032dc82b45cc24602ccc52edd028f1a0289e39035118353"
+    },
+    {
+      "timestamp": "2026-01-14T03:02:08.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4720",
+      "severity": "INFO",
+      "message": "Kullanıcı hesabı oluşturuldu: Yeni kullanıcı hesabı oluşturuldu",
+      "raw_data": "{'new_user': 'testuser', 'created_by': 'admin'}",
+      "metadata": {
+        "event_id": 4720,
+        "log_name": "Security",
+        "demo_mode": true,
+        "new_user": "testuser",
+        "created_by": "admin"
+      },
+      "hash_value": "e8a794f75f4bfb1d05be42eb0615ecd634024c6ceb1f0fb2b3e31c1d9bbf8d33"
+    },
+    {
+      "timestamp": "2026-01-14T02:08:40.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "WARNING",
+      "message": "Başarısız oturum açma: Başarısız oturum açma denemesi",
+      "raw_data": "{'user': 'admin', 'failure_reason': 'Yanlış şifre', 'ip_address': '10.0.0.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "failure_reason": "Yanlış şifre",
+        "ip_address": "10.0.0.50"
+      },
+      "hash_value": "f1564ced325a45c12a7f441e4559a8776656cf0d998df8fb0071e775fba92591"
+    },
+    {
+      "timestamp": "2026-01-14T02:08:08.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4740",
+      "severity": "WARNING",
+      "message": "Kullanıcı hesabı kilitlendi: Kullanıcı hesabı kilitlendi",
+      "raw_data": "{'locked_user': 'john.doe', 'reason': 'Çok fazla yanlış şifre'}",
+      "metadata": {
+        "event_id": 4740,
+        "log_name": "Security",
+        "demo_mode": true,
+        "locked_user": "john.doe",
+        "reason": "Çok fazla yanlış şifre"
+      },
+      "hash_value": "9ce360edc1eb92119952b7f41ca9ec526ef417edcbef67b1511150adea270b0a"
+    },
+    {
+      "timestamp": "2026-01-14T00:16:23.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4720",
+      "severity": "INFO",
+      "message": "Kullanıcı hesabı oluşturuldu: Yeni kullanıcı hesabı oluşturuldu",
+      "raw_data": "{'new_user': 'testuser', 'created_by': 'admin'}",
+      "metadata": {
+        "event_id": 4720,
+        "log_name": "Security",
+        "demo_mode": true,
+        "new_user": "testuser",
+        "created_by": "admin"
+      },
+      "hash_value": "ae3d25bba582919a49abf9886b67a4fda03bc4e51eed307c642c4b60d63a1ef2"
+    },
+    {
+      "timestamp": "2026-01-13T23:51:04.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4624",
+      "severity": "INFO",
+      "message": "Başarılı oturum açma: Kullanıcı başarıyla oturum açtı",
+      "raw_data": "{'user': 'admin', 'logon_type': 2, 'ip_address': '192.168.1.100'}",
+      "metadata": {
+        "event_id": 4624,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "logon_type": 2,
+        "ip_address": "192.168.1.100"
+      },
+      "hash_value": "5519cc688c4881a2b8f142d97807656dc78505daaab413e6ea6b5db8200c9ef5"
+    },
+    {
+      "timestamp": "2026-01-13T23:33:19.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "INFO",
+      "message": "Yeni işlem oluşturuldu: Yeni işlem başlatıldı",
+      "raw_data": "{'process': 'cmd.exe', 'parent': 'explorer.exe', 'user': 'admin'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "cmd.exe",
+        "parent": "explorer.exe",
+        "user": "admin"
+      },
+      "hash_value": "05e19e9b0a1884a66d64be45417d23252104bcddf484f79b88044136bba31a9f"
+    },
+    {
+      "timestamp": "2026-01-13T23:16:29.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-7045",
+      "severity": "ERROR",
+      "message": "Yeni servis kuruldu: Şüpheli: Yeni servis kuruldu",
+      "raw_data": "{'service_name': 'UpdateService', 'service_path': 'C:\\\\Temp\\\\svc.exe'}",
+      "metadata": {
+        "event_id": 7045,
+        "log_name": "Security",
+        "demo_mode": true,
+        "service_name": "UpdateService",
+        "service_path": "C:\\Temp\\svc.exe"
+      },
+      "hash_value": "5b3395d2ca0a14a315f59a189e4959900f001a3cfad960104203c2a3f1085d0b"
+    },
+    {
+      "timestamp": "2026-01-13T23:06:03.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-7045",
+      "severity": "ERROR",
+      "message": "Yeni servis kuruldu: Şüpheli: Yeni servis kuruldu",
+      "raw_data": "{'service_name': 'UpdateService', 'service_path': 'C:\\\\Temp\\\\svc.exe'}",
+      "metadata": {
+        "event_id": 7045,
+        "log_name": "Security",
+        "demo_mode": true,
+        "service_name": "UpdateService",
+        "service_path": "C:\\Temp\\svc.exe"
+      },
+      "hash_value": "202726f6b12cabb519c20644b10d145cccf1378bb0256016a76303994e642d6c"
+    },
+    {
+      "timestamp": "2026-01-13T23:00:32.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "ERROR",
+      "message": "Başarısız oturum açma: Şüpheli: Çok sayıda başarısız giriş denemesi",
+      "raw_data": "{'user': 'administrator', 'attempt_count': 15, 'ip_address': '203.0.113.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "administrator",
+        "attempt_count": 15,
+        "ip_address": "203.0.113.50"
+      },
+      "hash_value": "5dfc2956a90c983177df858d06e13144bbac7381db880b49e9a4f43b8b5ca6f7"
+    },
+    {
+      "timestamp": "2026-01-13T20:19:12.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4720",
+      "severity": "INFO",
+      "message": "Kullanıcı hesabı oluşturuldu: Yeni kullanıcı hesabı oluşturuldu",
+      "raw_data": "{'new_user': 'testuser', 'created_by': 'admin'}",
+      "metadata": {
+        "event_id": 4720,
+        "log_name": "Security",
+        "demo_mode": true,
+        "new_user": "testuser",
+        "created_by": "admin"
+      },
+      "hash_value": "51b8bac282e3c014707b9eb4ac0a1afaa3bbafcee2f76519478bad217d80ee95"
+    },
+    {
+      "timestamp": "2026-01-13T19:55:26.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4625",
+      "severity": "WARNING",
+      "message": "Başarısız oturum açma: Başarısız oturum açma denemesi",
+      "raw_data": "{'user': 'admin', 'failure_reason': 'Yanlış şifre', 'ip_address': '10.0.0.50'}",
+      "metadata": {
+        "event_id": 4625,
+        "log_name": "Security",
+        "demo_mode": true,
+        "user": "admin",
+        "failure_reason": "Yanlış şifre",
+        "ip_address": "10.0.0.50"
+      },
+      "hash_value": "b72b546e648be8e813a1fb6e6bcce3f1e53f791a1f6a241350453eb01d41c693"
+    },
+    {
+      "timestamp": "2026-01-13T19:33:16.417845",
+      "source": "Windows-Security",
+      "event_type": "EventID-4688",
+      "severity": "ERROR",
+      "message": "Yeni işlem oluşturuldu: Şüpheli: PowerShell encoded komutu",
+      "raw_data": "{'process': 'powershell.exe', 'command_line': '-enc JABjAGwA...', 'user': 'system'}",
+      "metadata": {
+        "event_id": 4688,
+        "log_name": "Security",
+        "demo_mode": true,
+        "process": "powershell.exe",
+        "command_line": "-enc JABjAGwA...",
+        "user": "system"
+      },
+      "hash_value": "dc98dfeec7d97dbbd919bc158376b7d91df0f7658a5aed2d5dcf97ac43eb8a4a"
+    }
+  ]
+}

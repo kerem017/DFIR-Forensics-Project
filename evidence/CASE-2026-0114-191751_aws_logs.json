@@ -1,0 +1,497 @@
+{
+  "case_id": "CASE-2026-0114-191751",
+  "log_type": "aws",
+  "collected_at": "2026-01-14T19:17:51.459734",
+  "total_records": 25,
+  "logs": [
+    {
+      "timestamp": "2026-01-14T19:11:24.422832",
+      "source": "AWS-CloudTrail-eu-west-1",
+      "event_type": "GetSecretValue",
+      "severity": "WARNING",
+      "message": "Secrets Manager değer okuma",
+      "raw_data": "{\"eventName\": \"GetSecretValue\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:role/SuspiciousRole\"}, \"sourceIPAddress\": \"172.16.0.100\", \"awsRegion\": \"eu-west-1\"}",
+      "metadata": {
+        "event_id": "evt-ae12a0a0702f25c4",
+        "event_source": "getsecretvalue.amazonaws.com",
+        "aws_region": "eu-west-1",
+        "source_ip": "172.16.0.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:role/SuspiciousRole"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "c2973868e1e256c692562c88b5e91f11f905f9f0dee8531aff409a53cdd30fcc"
+    },
+    {
+      "timestamp": "2026-01-14T19:07:00.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "AuthorizeSecurityGroupIngress",
+      "severity": "WARNING",
+      "message": "Security group kuralı ekleme",
+      "raw_data": "{\"eventName\": \"AuthorizeSecurityGroupIngress\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/dev\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"us-west-2\", \"from_port\": 22, \"to_port\": 22, \"cidr\": \"0.0.0.0/0\"}",
+      "metadata": {
+        "event_id": "evt-b032dbe9b5ef7581",
+        "event_source": "authorizesecuritygroupingress.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/dev"
+        },
+        "demo_mode": true,
+        "from_port": 22,
+        "to_port": 22,
+        "cidr": "0.0.0.0/0"
+      },
+      "hash_value": "7c0201c4ebfd9ca27e5e6fa80eb25d18417332d63d39c90e5b30355b291747c6"
+    },
+    {
+      "timestamp": "2026-01-14T17:12:29.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "ConsoleLogin",
+      "severity": "INFO",
+      "message": "AWS Console girişi",
+      "raw_data": "{\"eventName\": \"ConsoleLogin\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/admin\"}, \"sourceIPAddress\": \"192.168.1.100\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-57fda6b4077489fb",
+        "event_source": "consolelogin.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "192.168.1.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/admin"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "d37af07a172b7a09e777deb180af03942f90e4598cd37c3a05e667c55b369e16"
+    },
+    {
+      "timestamp": "2026-01-14T14:03:44.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "AuthorizeSecurityGroupIngress",
+      "severity": "WARNING",
+      "message": "Security group kuralı ekleme",
+      "raw_data": "{\"eventName\": \"AuthorizeSecurityGroupIngress\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/dev\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"us-west-2\", \"from_port\": 22, \"to_port\": 22, \"cidr\": \"0.0.0.0/0\"}",
+      "metadata": {
+        "event_id": "evt-ffe7e59ebbeddad9",
+        "event_source": "authorizesecuritygroupingress.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/dev"
+        },
+        "demo_mode": true,
+        "from_port": 22,
+        "to_port": 22,
+        "cidr": "0.0.0.0/0"
+      },
+      "hash_value": "2203d1938ddef309fa3e1ba6f842c7fa5dcabafadcebba40da8f25fd751404fe"
+    },
+    {
+      "timestamp": "2026-01-14T11:25:44.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "ConsoleLogin",
+      "severity": "INFO",
+      "message": "AWS Console girişi",
+      "raw_data": "{\"eventName\": \"ConsoleLogin\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/admin\"}, \"sourceIPAddress\": \"192.168.1.100\", \"awsRegion\": \"us-east-1\"}",
+      "metadata": {
+        "event_id": "evt-be09efbe59fafb4e",
+        "event_source": "consolelogin.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "192.168.1.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/admin"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "a03e6cc2fa1e2dfd40e18324ed3fe1861fda2a0c850a4594d9edfc76c3bc88ad"
+    },
+    {
+      "timestamp": "2026-01-14T11:02:25.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "AttachUserPolicy",
+      "severity": "ERROR",
+      "message": "Kullanıcıya policy ekleme",
+      "raw_data": "{\"eventName\": \"AttachUserPolicy\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/unknown\"}, \"sourceIPAddress\": \"192.0.2.50\", \"awsRegion\": \"us-west-2\", \"policy\": \"AdministratorAccess\"}",
+      "metadata": {
+        "event_id": "evt-2542ddb6279cef94",
+        "event_source": "attachuserpolicy.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "192.0.2.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/unknown"
+        },
+        "demo_mode": true,
+        "policy": "AdministratorAccess"
+      },
+      "hash_value": "5335607144c1b17ebdb7e5d9ef42d18ed9a681bcd5488c126d8cb5be8f0e05cd"
+    },
+    {
+      "timestamp": "2026-01-14T10:59:44.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "DescribeInstances",
+      "severity": "INFO",
+      "message": "AWS API: DescribeInstances",
+      "raw_data": "{\"eventName\": \"DescribeInstances\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/developer\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-6286fe2df2a337f8",
+        "event_source": "describeinstances.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/developer"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "31e5204ae38ba8dd3d943236a1f9f7d0aca669ae0845c848065c8c1b719a8fae"
+    },
+    {
+      "timestamp": "2026-01-14T08:53:51.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "AttachUserPolicy",
+      "severity": "ERROR",
+      "message": "Kullanıcıya policy ekleme",
+      "raw_data": "{\"eventName\": \"AttachUserPolicy\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/unknown\"}, \"sourceIPAddress\": \"192.0.2.50\", \"awsRegion\": \"us-east-1\", \"policy\": \"AdministratorAccess\"}",
+      "metadata": {
+        "event_id": "evt-5a46528e4a37841f",
+        "event_source": "attachuserpolicy.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "192.0.2.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/unknown"
+        },
+        "demo_mode": true,
+        "policy": "AdministratorAccess"
+      },
+      "hash_value": "e0d56b5e700e97ffa697b6b246d3597a2d8615c8a9aaccf949c32788ab43affe"
+    },
+    {
+      "timestamp": "2026-01-14T08:50:11.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "DescribeInstances",
+      "severity": "INFO",
+      "message": "AWS API: DescribeInstances",
+      "raw_data": "{\"eventName\": \"DescribeInstances\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/developer\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"us-west-2\"}",
+      "metadata": {
+        "event_id": "evt-756385e6b6e91cef",
+        "event_source": "describeinstances.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/developer"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "ba900c7459c789e5ba91d7980a941a1e818026c2f2c1a9b61753b52092c2e858"
+    },
+    {
+      "timestamp": "2026-01-14T07:11:45.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "CreateUser",
+      "severity": "WARNING",
+      "message": "IAM kullanıcı oluşturma",
+      "raw_data": "{\"eventName\": \"CreateUser\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/compromised\"}, \"sourceIPAddress\": \"10.0.0.200\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-95b3e0d935ed311c",
+        "event_source": "createuser.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "10.0.0.200",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/compromised"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "56b5a588396be8608809123fe3ed50b74df189e734213ef729835ba7d72ed314"
+    },
+    {
+      "timestamp": "2026-01-14T05:20:54.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "AttachUserPolicy",
+      "severity": "ERROR",
+      "message": "Kullanıcıya policy ekleme",
+      "raw_data": "{\"eventName\": \"AttachUserPolicy\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/unknown\"}, \"sourceIPAddress\": \"192.0.2.50\", \"awsRegion\": \"us-east-1\", \"policy\": \"AdministratorAccess\"}",
+      "metadata": {
+        "event_id": "evt-614e6db925354faa",
+        "event_source": "attachuserpolicy.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "192.0.2.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/unknown"
+        },
+        "demo_mode": true,
+        "policy": "AdministratorAccess"
+      },
+      "hash_value": "9a160455abcffb1f1269e132e95cede5b3cded563a056bfde76e2926dc2506e3"
+    },
+    {
+      "timestamp": "2026-01-14T03:40:52.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "GetSecretValue",
+      "severity": "WARNING",
+      "message": "Secrets Manager değer okuma",
+      "raw_data": "{\"eventName\": \"GetSecretValue\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:role/SuspiciousRole\"}, \"sourceIPAddress\": \"172.16.0.100\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-8b7300af6a31e7fb",
+        "event_source": "getsecretvalue.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "172.16.0.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:role/SuspiciousRole"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "e5a8f34f171da38e75bc87169cd3a9be1a54d669726fa782b19b7e9ba6a2a7fc"
+    },
+    {
+      "timestamp": "2026-01-14T02:34:57.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "GetObject",
+      "severity": "INFO",
+      "message": "AWS API: GetObject",
+      "raw_data": "{\"eventName\": \"GetObject\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:role/LambdaRole\"}, \"sourceIPAddress\": \"10.0.0.100\", \"awsRegion\": \"us-east-1\"}",
+      "metadata": {
+        "event_id": "evt-167e8da81722e072",
+        "event_source": "getobject.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "10.0.0.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:role/LambdaRole"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "8f8e97a2804035fccb079fd83c9ba11eeeb480089dfdfa9f6333072b28ed1c39"
+    },
+    {
+      "timestamp": "2026-01-14T01:52:02.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "DescribeInstances",
+      "severity": "INFO",
+      "message": "AWS API: DescribeInstances",
+      "raw_data": "{\"eventName\": \"DescribeInstances\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/developer\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"us-east-1\"}",
+      "metadata": {
+        "event_id": "evt-2ccaa7e7ee14b864",
+        "event_source": "describeinstances.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/developer"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "6fc5fdf822eed8f0efbd4ac6cfa5984d598a33d07f8b521765856eee30fda8ec"
+    },
+    {
+      "timestamp": "2026-01-14T01:47:42.422832",
+      "source": "AWS-CloudTrail-us-east-1",
+      "event_type": "DeleteTrail",
+      "severity": "CRITICAL",
+      "message": "CloudTrail silme",
+      "raw_data": "{\"eventName\": \"DeleteTrail\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/attacker\"}, \"sourceIPAddress\": \"203.0.113.200\", \"awsRegion\": \"us-east-1\"}",
+      "metadata": {
+        "event_id": "evt-cb578b880ab98baf",
+        "event_source": "deletetrail.amazonaws.com",
+        "aws_region": "us-east-1",
+        "source_ip": "203.0.113.200",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/attacker"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "bbcfddf8e29e7a14012214741a7aa0e1bcf0859659e779559f39328d9e38e107"
+    },
+    {
+      "timestamp": "2026-01-14T01:43:55.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "ModifySnapshotAttribute",
+      "severity": "ERROR",
+      "message": "EBS snapshot paylaşımı",
+      "raw_data": "{\"eventName\": \"ModifySnapshotAttribute\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/admin\"}, \"sourceIPAddress\": \"192.168.1.100\", \"awsRegion\": \"us-west-2\", \"create_volume_permission\": \"all\"}",
+      "metadata": {
+        "event_id": "evt-e829a02083b9fea5",
+        "event_source": "modifysnapshotattribute.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "192.168.1.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/admin"
+        },
+        "demo_mode": true,
+        "create_volume_permission": "all"
+      },
+      "hash_value": "50f3bcd7abd9a790b1b280d870d669bd2e48381bd7fcd00e84e5bf16f9dcee5b"
+    },
+    {
+      "timestamp": "2026-01-14T01:15:41.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "ConsoleLogin",
+      "severity": "WARNING",
+      "message": "AWS Console girişi",
+      "raw_data": "{\"eventName\": \"ConsoleLogin\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:root\"}, \"sourceIPAddress\": \"203.0.113.50\", \"awsRegion\": \"ap-northeast-1\", \"error_code\": \"Failed\", \"error_message\": \"InvalidClientTokenId\"}",
+      "metadata": {
+        "event_id": "evt-5e98a48ae24a154b",
+        "event_source": "consolelogin.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "203.0.113.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:root"
+        },
+        "demo_mode": true,
+        "error_code": "Failed",
+        "error_message": "InvalidClientTokenId"
+      },
+      "hash_value": "f9d71347bd2b2fda6e2292bfd37eb0e04ba7e1e03ea44151c5a9d6cebe763491"
+    },
+    {
+      "timestamp": "2026-01-14T00:34:36.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "GetObject",
+      "severity": "INFO",
+      "message": "AWS API: GetObject",
+      "raw_data": "{\"eventName\": \"GetObject\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:role/LambdaRole\"}, \"sourceIPAddress\": \"10.0.0.100\", \"awsRegion\": \"us-west-2\"}",
+      "metadata": {
+        "event_id": "evt-b3c56f01a0e45a61",
+        "event_source": "getobject.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "10.0.0.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:role/LambdaRole"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "d91633c176b6ad00f88403d36f1775a3276b795c3a6ad6cc9b2f5f0ff1297799"
+    },
+    {
+      "timestamp": "2026-01-13T23:55:59.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "StopLogging",
+      "severity": "CRITICAL",
+      "message": "CloudTrail logging durdurma",
+      "raw_data": "{\"eventName\": \"StopLogging\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/attacker\"}, \"sourceIPAddress\": \"203.0.113.200\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-26ea4ac255c307e1",
+        "event_source": "stoplogging.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "203.0.113.200",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/attacker"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "9286772432a37c40d150803bdf72b450b36b27577f29a01f2bc965082829c087"
+    },
+    {
+      "timestamp": "2026-01-13T23:34:41.422832",
+      "source": "AWS-CloudTrail-eu-west-1",
+      "event_type": "DescribeInstances",
+      "severity": "INFO",
+      "message": "AWS API: DescribeInstances",
+      "raw_data": "{\"eventName\": \"DescribeInstances\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/developer\"}, \"sourceIPAddress\": \"10.0.0.50\", \"awsRegion\": \"eu-west-1\"}",
+      "metadata": {
+        "event_id": "evt-147faa29ab9a56dd",
+        "event_source": "describeinstances.amazonaws.com",
+        "aws_region": "eu-west-1",
+        "source_ip": "10.0.0.50",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/developer"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "54b9eb9f13c45d45de26e79498fe62230b18715a77480a582ca3a65af75cc4d4"
+    },
+    {
+      "timestamp": "2026-01-13T21:34:34.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "ModifySnapshotAttribute",
+      "severity": "ERROR",
+      "message": "EBS snapshot paylaşımı",
+      "raw_data": "{\"eventName\": \"ModifySnapshotAttribute\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/admin\"}, \"sourceIPAddress\": \"192.168.1.100\", \"awsRegion\": \"us-west-2\", \"create_volume_permission\": \"all\"}",
+      "metadata": {
+        "event_id": "evt-6640f3f0f831427d",
+        "event_source": "modifysnapshotattribute.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "192.168.1.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/admin"
+        },
+        "demo_mode": true,
+        "create_volume_permission": "all"
+      },
+      "hash_value": "2b3706764cd2e4b85618ba80b18b1e0cc66e55fb32e690c6151e18888f3c95e4"
+    },
+    {
+      "timestamp": "2026-01-13T20:30:54.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "ModifySnapshotAttribute",
+      "severity": "ERROR",
+      "message": "EBS snapshot paylaşımı",
+      "raw_data": "{\"eventName\": \"ModifySnapshotAttribute\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/admin\"}, \"sourceIPAddress\": \"192.168.1.100\", \"awsRegion\": \"us-west-2\", \"create_volume_permission\": \"all\"}",
+      "metadata": {
+        "event_id": "evt-f50c900ee4b940c0",
+        "event_source": "modifysnapshotattribute.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "192.168.1.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/admin"
+        },
+        "demo_mode": true,
+        "create_volume_permission": "all"
+      },
+      "hash_value": "57610a149ce00f60582a40d606d4b9826ee62956ee1700e3be31b9ffaa3d65eb"
+    },
+    {
+      "timestamp": "2026-01-13T20:04:58.422832",
+      "source": "AWS-CloudTrail-ap-northeast-1",
+      "event_type": "DeleteTrail",
+      "severity": "CRITICAL",
+      "message": "CloudTrail silme",
+      "raw_data": "{\"eventName\": \"DeleteTrail\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/attacker\"}, \"sourceIPAddress\": \"203.0.113.200\", \"awsRegion\": \"ap-northeast-1\"}",
+      "metadata": {
+        "event_id": "evt-b069ac289bca4902",
+        "event_source": "deletetrail.amazonaws.com",
+        "aws_region": "ap-northeast-1",
+        "source_ip": "203.0.113.200",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/attacker"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "12745861685d0d1cf2e8ba3094e60fc3fd194a0b5eef939d6b29c5005b0c3dc5"
+    },
+    {
+      "timestamp": "2026-01-13T19:48:42.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "StopLogging",
+      "severity": "CRITICAL",
+      "message": "CloudTrail logging durdurma",
+      "raw_data": "{\"eventName\": \"StopLogging\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:user/attacker\"}, \"sourceIPAddress\": \"203.0.113.200\", \"awsRegion\": \"us-west-2\"}",
+      "metadata": {
+        "event_id": "evt-f1c7b246029dd0e3",
+        "event_source": "stoplogging.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "203.0.113.200",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:user/attacker"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "55a0abd7f87e958fbd4f1bb5cdad45e07b85b6287072eb1c7d9103485edee6be"
+    },
+    {
+      "timestamp": "2026-01-13T19:44:58.422832",
+      "source": "AWS-CloudTrail-us-west-2",
+      "event_type": "GetObject",
+      "severity": "INFO",
+      "message": "AWS API: GetObject",
+      "raw_data": "{\"eventName\": \"GetObject\", \"userIdentity\": {\"arn\": \"arn:aws:iam::123456789012:role/LambdaRole\"}, \"sourceIPAddress\": \"10.0.0.100\", \"awsRegion\": \"us-west-2\"}",
+      "metadata": {
+        "event_id": "evt-a793f2535b52e6f6",
+        "event_source": "getobject.amazonaws.com",
+        "aws_region": "us-west-2",
+        "source_ip": "10.0.0.100",
+        "user_identity": {
+          "arn": "arn:aws:iam::123456789012:role/LambdaRole"
+        },
+        "demo_mode": true
+      },
+      "hash_value": "7c754aff9f5110c199e2289e446cc071edfc99dcaab73f86357e3043d5222226"
+    }
+  ]
+}

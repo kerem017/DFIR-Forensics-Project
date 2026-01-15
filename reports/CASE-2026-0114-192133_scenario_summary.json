@@ -1,0 +1,314 @@
+{
+  "scenario": "Şüpheli Yetkisiz Erişim Olayı İncelemesi",
+  "case_id": "CASE-2026-0114-192133",
+  "incident_id": "INC-2026-0114-192133",
+  "start_time": "2026-01-14T19:21:33.074610",
+  "analyst": "Ahmet Yılmaz",
+  "organization": "Demo Kurumsal A.Ş.",
+  "phases": [
+    {
+      "phase": "Log Toplama",
+      "description": "Farklı kaynaklardan güvenlik logları toplandı",
+      "steps": [
+        {
+          "step": "Windows Event Log",
+          "total_logs": 50,
+          "suspicious_events": 0,
+          "collection_hash": "63e260f76a4112105cb976140df5f298684eb8414708a5798cc725a21bf82a0d",
+          "sample_events": []
+        },
+        {
+          "step": "Syslog",
+          "total_logs": 30,
+          "collection_hash": "739eb64e9333fd556fdbcb3d4aba5e3cf3ecacec782e8291a601b01d9764982a"
+        },
+        {
+          "step": "AWS CloudTrail",
+          "total_logs": 25,
+          "security_events": 0,
+          "collection_hash": "fba24dddee158f7032a625d992a3187ac283ce067c95b8928def008077132d61"
+        },
+        {
+          "step": "Azure Activity Log",
+          "total_logs": 20,
+          "collection_hash": "2822b4291dc225b68c0c4a82e34455b9ebe0f4c1be44ce26ee402b74d473209f"
+        }
+      ]
+    },
+    {
+      "phase": "Delil Yönetimi",
+      "description": "Toplanan loglar delil olarak kaydedildi ve hash'lendi",
+      "steps": [
+        {
+          "step": "Hash Hesaplama",
+          "files_processed": 4,
+          "algorithms_used": [
+            "SHA-256",
+            "SHA-512",
+            "BLAKE2b"
+          ],
+          "results": [
+            {
+              "file": "CASE-2026-0114-192133_windows_logs.json",
+              "sha256": "1ef52f19ce00ce9fa8664b66c4c825ca...",
+              "sha512": "f2c3c244707bd04e4d2e4702cd708c1d...",
+              "blake2b": "3c303df10a52330f763be5fc184dfb77..."
+            },
+            {
+              "file": "CASE-2026-0114-192133_syslog_logs.json",
+              "sha256": "2197d9e581fbb9e74f88036102a195bc...",
+              "sha512": "1ff7ef76be592cea1c5e56f33f5aa34b...",
+              "blake2b": "b27278cf17fd5a800e0c34620f2cc382..."
+            },
+            {
+              "file": "CASE-2026-0114-192133_aws_logs.json",
+              "sha256": "1adf13e81331f24dc9a6840d5c64a087...",
+              "sha512": "6b9bfae79ae763f7f776850c2f670b91...",
+              "blake2b": "d3044a9c74eb2cee6eeb43af4b7a2d86..."
+            },
+            {
+              "file": "CASE-2026-0114-192133_azure_logs.json",
+              "sha256": "0f7e1829885446f5805131418a24ceda...",
+              "sha512": "246575090ef36b8d638693cb7289e868...",
+              "blake2b": "cd77c754adbd4f7819db47ae4d51a3a4..."
+            }
+          ]
+        },
+        {
+          "step": "Chain of Custody",
+          "registered_evidence": [
+            "EVD-CASE-2026-0114-192133-001",
+            "EVD-CASE-2026-0114-192133-002",
+            "EVD-CASE-2026-0114-192133-003",
+            "EVD-CASE-2026-0114-192133-004"
+          ],
+          "initial_handler": "Ahmet Yılmaz",
+          "location": "SOC Lab - İstanbul"
+        },
+        {
+          "step": "Delil Transferi",
+          "transfers": [
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-001",
+              "transferred_to": "Mehmet Kaya",
+              "new_location": "Forensics Lab - Ankara"
+            },
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-002",
+              "transferred_to": "Mehmet Kaya",
+              "new_location": "Forensics Lab - Ankara"
+            }
+          ]
+        },
+        {
+          "step": "Bütünlük Doğrulama",
+          "verifications": [
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-001",
+              "valid": true,
+              "total_records": 3
+            },
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-002",
+              "valid": true,
+              "total_records": 3
+            },
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-003",
+              "valid": true,
+              "total_records": 1
+            },
+            {
+              "evidence_id": "EVD-CASE-2026-0114-192133-004",
+              "valid": true,
+              "total_records": 1
+            }
+          ],
+          "all_valid": true
+        }
+      ]
+    },
+    {
+      "phase": "Ağ Analizi",
+      "description": "Şüpheli ağ trafiği analiz edildi",
+      "steps": [
+        {
+          "step": "Trafik İzleme",
+          "status": "started",
+          "duration": "5 saniye (demo)"
+        },
+        {
+          "step": "Saldırı Simülasyonu",
+          "attacks_simulated": [
+            "port_scan",
+            "brute_force",
+            "data_exfiltration"
+          ],
+          "purpose": "Eğitim ve test amaçlı"
+        },
+        {
+          "step": "Alert Özeti",
+          "total_alerts": 0,
+          "by_severity": {
+            "HIGH": 7,
+            "CRITICAL": 1
+          },
+          "by_type": {
+            "PORT_SCAN": 7,
+            "SYN_FLOOD": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": "GDPR Uyumluluk",
+      "description": "Kişisel veri işleme ve ihlal yönetimi",
+      "steps": [
+        {
+          "step": "Kişisel Veri Kaydı",
+          "affected_subjects": 3,
+          "records": [
+            {
+              "subject_id": "USER-001",
+              "category": "personal",
+              "fields": [
+                "ad",
+                "soyad",
+                "tc_no"
+              ]
+            },
+            {
+              "subject_id": "USER-002",
+              "category": "communication",
+              "fields": [
+                "email",
+                "telefon"
+              ]
+            },
+            {
+              "subject_id": "USER-003",
+              "category": "financial",
+              "fields": [
+                "iban",
+                "kredi_karti_son4"
+              ]
+            }
+          ]
+        },
+        {
+          "step": "Veri İhlali Bildirimi",
+          "breach_id": "BRH-20260114192135-c5a2d7b8",
+          "affected_records": 150,
+          "risk_level": "high",
+          "notification_deadline": "72 saat içinde bildirilmeli (GDPR Madde 33)",
+          "remediation_actions": 4
+        },
+        {
+          "step": "Veri Sahibi Talepleri",
+          "requests_handled": [
+            {
+              "type": "access",
+              "subject": "USER-001",
+              "status": "completed"
+            },
+            {
+              "type": "portability",
+              "subject": "USER-002",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "step": "Uyumluluk Raporu",
+          "total_records": 0,
+          "active_breaches": 0,
+          "pending_requests": 0
+        }
+      ]
+    },
+    {
+      "phase": "Veri Egemenliği",
+      "description": "Veri lokasyonu ve sınır ötesi transfer yönetimi",
+      "steps": [
+        {
+          "step": "Veri Lokasyonları",
+          "locations": [
+            {
+              "data_type": "primary_db",
+              "country": "Türkiye",
+              "region": "İstanbul DC"
+            },
+            {
+              "data_type": "backup_db",
+              "country": "Almanya",
+              "region": "Frankfurt DC"
+            },
+            {
+              "data_type": "analytics",
+              "country": "ABD",
+              "region": "AWS us-east-1"
+            },
+            {
+              "data_type": "logs",
+              "country": "İrlanda",
+              "region": "Azure EU West"
+            }
+          ]
+        },
+        {
+          "step": "Sınır Ötesi Transferler",
+          "transfers": [
+            {
+              "from": "Türkiye",
+              "to": "Almanya",
+              "mechanism": "standard_contractual_clauses",
+              "compliant": true,
+              "adequacy": false
+            },
+            {
+              "from": "Türkiye",
+              "to": "ABD",
+              "mechanism": "standard_contractual_clauses",
+              "compliant": true,
+              "adequacy": false
+            }
+          ]
+        },
+        {
+          "step": "Egemenlik Raporu",
+          "total_locations": 0,
+          "countries": [],
+          "cross_border_transfers": 0
+        }
+      ]
+    },
+    {
+      "phase": "Raporlama",
+      "description": "Olay ve uyumluluk raporları oluşturuldu",
+      "steps": [
+        {
+          "step": "Olay Raporu",
+          "report_path": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\incident_report_INC-2026-0114-192133_20260114_192135.html",
+          "format": "HTML"
+        },
+        {
+          "step": "GDPR Raporu",
+          "report_path": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\gdpr_compliance_report_20260114_192135.html",
+          "format": "HTML"
+        },
+        {
+          "step": "Adli Bilişim Raporu",
+          "report_path": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\forensic_report_CASE-2026-0114-192133_20260114_192135.html",
+          "format": "HTML"
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "incident": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\incident_report_INC-2026-0114-192133_20260114_192135.html",
+    "gdpr": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\gdpr_compliance_report_20260114_192135.html",
+    "forensic": "C:\\Users\\kyust\\Desktop\\DFIR-Forensics-Project\\reports\\forensic_report_CASE-2026-0114-192133_20260114_192135.html"
+  },
+  "end_time": "2026-01-14T19:21:35.303275",
+  "status": "completed"
+}

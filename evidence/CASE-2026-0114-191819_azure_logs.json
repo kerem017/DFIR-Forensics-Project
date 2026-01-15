@@ -1,0 +1,268 @@
+{
+  "case_id": "CASE-2026-0114-191819",
+  "log_type": "azure",
+  "collected_at": "2026-01-14T19:18:19.410171",
+  "total_records": 20,
+  "logs": [
+    {
+      "timestamp": "2026-01-14T09:45:59.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Authorization/roleAssignments/write",
+      "severity": "WARNING",
+      "message": "Rol ataması yapıldı",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "e3ef1e7d77fcff5cec46791e9e01057c4ba4855bc227a62ca9ee9e28cbd1a12b"
+    },
+    {
+      "timestamp": "2026-01-14T09:23:15.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Authorization/roleAssignments/write",
+      "severity": "WARNING",
+      "message": "Rol ataması yapıldı",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "7fad19fe176a0ff905c789b26d81541f7102df27592974b9b164043b261301d4"
+    },
+    {
+      "timestamp": "2026-01-14T06:06:24.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "2e5d097dced79d3a495e5e46735a7b5c9e253f830b5b4a91b74497baa2f832fc"
+    },
+    {
+      "timestamp": "2026-01-14T05:46:05.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "f92d26fb43cbff96ecc4ecc4fd2ecacd34539949f1c50ef4c10031d062673254"
+    },
+    {
+      "timestamp": "2026-01-14T03:38:38.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Network/networkSecurityGroups/write",
+      "severity": "WARNING",
+      "message": "NSG kuralı değişti",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "21964abd722154b14533626954604367829ded3a1f8f89c4be12e8f613ef934a"
+    },
+    {
+      "timestamp": "2026-01-13T19:46:34.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Compute/virtualMachines/write",
+      "severity": "INFO",
+      "message": "VM oluşturuldu/güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "45c8df4b91b7ff38b97470775eed24d66dff1d92d5fd6132393d87981a2c583f"
+    },
+    {
+      "timestamp": "2026-01-14T10:48:13.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "3dfd9079f43be858fe93fa0d991f9fffdd09b23dee0cf2d65a4442cdf3128d1a"
+    },
+    {
+      "timestamp": "2026-01-14T03:32:12.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Authorization/roleAssignments/write",
+      "severity": "WARNING",
+      "message": "Rol ataması yapıldı",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "5f7ae067a0f3cc84a468210c3afe203bb22d63edcc12cab1396251f3f0e28500"
+    },
+    {
+      "timestamp": "2026-01-14T03:37:31.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Network/networkSecurityGroups/write",
+      "severity": "WARNING",
+      "message": "NSG kuralı değişti",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "5bae59928ea2179bd5bac894f086ac5a17f91264533067916f5cb6ce084c547a"
+    },
+    {
+      "timestamp": "2026-01-14T16:23:04.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "b6866541636fee140cf25d65a0570fa9fd31b5f9c5150d703b6ccf88f6adf4bb"
+    },
+    {
+      "timestamp": "2026-01-14T18:55:31.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Storage/storageAccounts/write",
+      "severity": "INFO",
+      "message": "Storage account güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "25108c87def0b366919a644145959378d34671208c6f7253f3f263f334195c8f"
+    },
+    {
+      "timestamp": "2026-01-14T18:12:09.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "cc193cc25ca610812f462b6fc5910716e8753af56ddc8d393686b43a0bd072c5"
+    },
+    {
+      "timestamp": "2026-01-14T14:58:31.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Network/networkSecurityGroups/write",
+      "severity": "WARNING",
+      "message": "NSG kuralı değişti",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "da088602ed492eabbf1d97d3f6c94d79d1548398bea63f5ade25521c1ff4ce8e"
+    },
+    {
+      "timestamp": "2026-01-14T12:25:27.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Storage/storageAccounts/write",
+      "severity": "INFO",
+      "message": "Storage account güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "644d31c88f316b4ec1b97902ff14236ca2ac062a7b69bca2c09082e9b875c32f"
+    },
+    {
+      "timestamp": "2026-01-14T07:37:08.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "5ff5d6d848411e0156f656bee42fe3449cf48b127cd7f66675b56623fe44d03c"
+    },
+    {
+      "timestamp": "2026-01-14T03:53:05.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Storage/storageAccounts/write",
+      "severity": "INFO",
+      "message": "Storage account güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "a67cfd396cfdd28ddee1c62b6ebd98aa428bd62c2ab1db615a0ea6280b97837a"
+    },
+    {
+      "timestamp": "2026-01-14T16:56:58.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Authorization/roleAssignments/write",
+      "severity": "WARNING",
+      "message": "Rol ataması yapıldı",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "58e416aebe68ae7505386815cb100912a76422f5b22afdca183c1af96e2eb134"
+    },
+    {
+      "timestamp": "2026-01-13T23:33:38.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.KeyVault/vaults/secrets/read",
+      "severity": "INFO",
+      "message": "Key Vault secret okundu",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "1b8c4ed406ed6e7398dfa07a0845b1c4482b04ac0a7586ac8cff1d4970d38e07"
+    },
+    {
+      "timestamp": "2026-01-14T02:30:55.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Storage/storageAccounts/write",
+      "severity": "INFO",
+      "message": "Storage account güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "13fbe522dcd4b025e91ad38eaa6c6270ea6e610eb44c14e4e8bf0029d1731a2c"
+    },
+    {
+      "timestamp": "2026-01-14T14:59:23.367379",
+      "source": "Azure-ActivityLog",
+      "event_type": "Microsoft.Compute/virtualMachines/write",
+      "severity": "INFO",
+      "message": "VM oluşturuldu/güncellendi",
+      "raw_data": "{}",
+      "metadata": {
+        "demo_mode": true,
+        "subscription_id": "demo-sub"
+      },
+      "hash_value": "bbb6f5aac6fd44a7f84bc48143d4acd99b6ca8dc83e3e111f68f9f0ad52da8ef"
+    }
+  ]
+}

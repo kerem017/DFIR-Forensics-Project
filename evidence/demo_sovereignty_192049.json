@@ -1,0 +1,163 @@
+{
+  "last_updated": "2026-01-14T19:20:51.847876",
+  "locations": [
+    {
+      "location_id": "LOC-20260114192051-5c19eff6",
+      "data_type": "CASE-2026-0114-192049_primary_db",
+      "storage_provider": "production",
+      "region": "İstanbul DC",
+      "country": "Türkiye",
+      "residency": "Other",
+      "data_center": null,
+      "encryption_at_rest": true,
+      "encryption_in_transit": true,
+      "access_controls": [
+        "RBAC",
+        "MFA"
+      ],
+      "compliance_certifications": [],
+      "created_at": "2026-01-14T19:20:51.831920",
+      "metadata": {}
+    },
+    {
+      "location_id": "LOC-20260114192051-a82e0606",
+      "data_type": "CASE-2026-0114-192049_backup_db",
+      "storage_provider": "backup",
+      "region": "Frankfurt DC",
+      "country": "Almanya",
+      "residency": "Other",
+      "data_center": null,
+      "encryption_at_rest": true,
+      "encryption_in_transit": true,
+      "access_controls": [
+        "RBAC",
+        "MFA"
+      ],
+      "compliance_certifications": [],
+      "created_at": "2026-01-14T19:20:51.833913",
+      "metadata": {}
+    },
+    {
+      "location_id": "LOC-20260114192051-14490c3f",
+      "data_type": "CASE-2026-0114-192049_analytics",
+      "storage_provider": "analytics",
+      "region": "AWS us-east-1",
+      "country": "ABD",
+      "residency": "Other",
+      "data_center": null,
+      "encryption_at_rest": true,
+      "encryption_in_transit": true,
+      "access_controls": [
+        "RBAC",
+        "MFA"
+      ],
+      "compliance_certifications": [],
+      "created_at": "2026-01-14T19:20:51.840894",
+      "metadata": {}
+    },
+    {
+      "location_id": "LOC-20260114192051-f13724f4",
+      "data_type": "CASE-2026-0114-192049_logs",
+      "storage_provider": "logging",
+      "region": "Azure EU West",
+      "country": "İrlanda",
+      "residency": "Other",
+      "data_center": null,
+      "encryption_at_rest": true,
+      "encryption_in_transit": true,
+      "access_controls": [
+        "RBAC",
+        "MFA"
+      ],
+      "compliance_certifications": [],
+      "created_at": "2026-01-14T19:20:51.842891",
+      "metadata": {}
+    }
+  ],
+  "transfers": [
+    {
+      "transfer_id": "TRF-20260114192051-cfcad0af",
+      "source_location": "Other",
+      "destination_location": "Other",
+      "source_country": "Türkiye",
+      "destination_country": "Almanya",
+      "data_types": [
+        "incident_logs",
+        "user_data"
+      ],
+      "transfer_mechanism": "standard_contractual_clauses",
+      "legal_basis": "Meşru Menfaat (GDPR Madde 6(1)(f))",
+      "started_at": "2026-01-14T19:20:51.844884",
+      "frequency": "one-time",
+      "volume_estimate": "~500 MB",
+      "safeguards": [
+        "Encryption",
+        "Access Control"
+      ],
+      "risk_assessment_done": true,
+      "dpia_required": false,
+      "dpia_completed": false,
+      "approved_by": null,
+      "valid_until": null,
+      "metadata": {}
+    },
+    {
+      "transfer_id": "TRF-20260114192051-b18f5e81",
+      "source_location": "Other",
+      "destination_location": "Other",
+      "source_country": "Türkiye",
+      "destination_country": "ABD",
+      "data_types": [
+        "incident_logs",
+        "user_data"
+      ],
+      "transfer_mechanism": "standard_contractual_clauses",
+      "legal_basis": "Meşru Menfaat (GDPR Madde 6(1)(f))",
+      "started_at": "2026-01-14T19:20:51.847876",
+      "frequency": "one-time",
+      "volume_estimate": "~500 MB",
+      "safeguards": [
+        "Encryption",
+        "Access Control"
+      ],
+      "risk_assessment_done": true,
+      "dpia_required": false,
+      "dpia_completed": false,
+      "approved_by": null,
+      "valid_until": null,
+      "metadata": {}
+    }
+  ],
+  "audit_log": [
+    {
+      "timestamp": "2026-01-14T19:20:51.831920",
+      "action": "LOCATION_REGISTERED",
+      "details": "Lokasyon: LOC-20260114192051-5c19eff6 (Türkiye)"
+    },
+    {
+      "timestamp": "2026-01-14T19:20:51.833913",
+      "action": "LOCATION_REGISTERED",
+      "details": "Lokasyon: LOC-20260114192051-a82e0606 (Almanya)"
+    },
+    {
+      "timestamp": "2026-01-14T19:20:51.840894",
+      "action": "LOCATION_REGISTERED",
+      "details": "Lokasyon: LOC-20260114192051-14490c3f (ABD)"
+    },
+    {
+      "timestamp": "2026-01-14T19:20:51.842891",
+      "action": "LOCATION_REGISTERED",
+      "details": "Lokasyon: LOC-20260114192051-f13724f4 (İrlanda)"
+    },
+    {
+      "timestamp": "2026-01-14T19:20:51.844884",
+      "action": "TRANSFER_REGISTERED",
+      "details": "Aktarım: Türkiye -> Almanya"
+    },
+    {
+      "timestamp": "2026-01-14T19:20:51.847876",
+      "action": "TRANSFER_REGISTERED",
+      "details": "Aktarım: Türkiye -> ABD"
+    }
+  ]
+}

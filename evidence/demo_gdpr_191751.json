@@ -1,0 +1,131 @@
+{
+  "organization": "Organization",
+  "last_updated": "2026-01-14T19:17:53.631862",
+  "data_records": [
+    {
+      "record_id": "PDR-20260114191753-105c10da",
+      "data_subject_id": "USER-001",
+      "data_category": "personal",
+      "data_fields": [
+        "ad",
+        "soyad",
+        "tc_no"
+      ],
+      "legal_basis": "legitimate_interest",
+      "purpose": "Güvenlik olayı incelemesi",
+      "collected_at": "2026-01-14T19:17:53.626875",
+      "retention_period_days": 365,
+      "source": "incident_investigation",
+      "recipients": [],
+      "cross_border_transfer": false,
+      "transfer_destination": null,
+      "encryption_status": true,
+      "anonymized": false,
+      "metadata": {}
+    },
+    {
+      "record_id": "PDR-20260114191753-cda90875",
+      "data_subject_id": "USER-002",
+      "data_category": "communication",
+      "data_fields": [
+        "email",
+        "telefon"
+      ],
+      "legal_basis": "legitimate_interest",
+      "purpose": "Güvenlik olayı incelemesi",
+      "collected_at": "2026-01-14T19:17:53.627873",
+      "retention_period_days": 365,
+      "source": "incident_investigation",
+      "recipients": [],
+      "cross_border_transfer": false,
+      "transfer_destination": null,
+      "encryption_status": true,
+      "anonymized": false,
+      "metadata": {}
+    },
+    {
+      "record_id": "PDR-20260114191753-c8b3e2dd",
+      "data_subject_id": "USER-003",
+      "data_category": "financial",
+      "data_fields": [
+        "iban",
+        "kredi_karti_son4"
+      ],
+      "legal_basis": "legitimate_interest",
+      "purpose": "Güvenlik olayı incelemesi",
+      "collected_at": "2026-01-14T19:17:53.628869",
+      "retention_period_days": 365,
+      "source": "incident_investigation",
+      "recipients": [],
+      "cross_border_transfer": false,
+      "transfer_destination": null,
+      "encryption_status": true,
+      "anonymized": false,
+      "metadata": {}
+    }
+  ],
+  "breach_records": [
+    {
+      "breach_id": "BRH-20260114191753-6b6fe4f0",
+      "discovered_at": "2026-01-14T19:17:53.628869",
+      "reported_at": null,
+      "breach_type": "unauthorized_access",
+      "affected_records": 150,
+      "affected_categories": [
+        "personal",
+        "communication"
+      ],
+      "risk_level": "high",
+      "description": "Yetkisiz erişim sonucu kişisel verilere erişim tespit edildi",
+      "root_cause": "Brute force saldırısı ile hesap ele geçirme",
+      "remediation_actions": [
+        "Etkilenen hesapların şifreleri sıfırlandı",
+        "Multi-factor authentication zorunlu hale getirildi",
+        "IP bazlı erişim kısıtlaması uygulandı",
+        "Etkilenen kullanıcılar bilgilendirildi"
+      ],
+      "notified_authority": false,
+      "notified_subjects": false,
+      "notification_details": {}
+    }
+  ],
+  "consent_records": {},
+  "audit_log": [
+    {
+      "timestamp": "2026-01-14T19:17:53.626875",
+      "action": "DATA_REGISTERED",
+      "details": "Veri kaydı: PDR-20260114191753-105c10da",
+      "user": "System"
+    },
+    {
+      "timestamp": "2026-01-14T19:17:53.627873",
+      "action": "DATA_REGISTERED",
+      "details": "Veri kaydı: PDR-20260114191753-cda90875",
+      "user": "System"
+    },
+    {
+      "timestamp": "2026-01-14T19:17:53.628869",
+      "action": "DATA_REGISTERED",
+      "details": "Veri kaydı: PDR-20260114191753-c8b3e2dd",
+      "user": "System"
+    },
+    {
+      "timestamp": "2026-01-14T19:17:53.629868",
+      "action": "BREACH_REPORTED",
+      "details": "İhlal kaydı: BRH-20260114191753-6b6fe4f0",
+      "user": "System"
+    },
+    {
+      "timestamp": "2026-01-14T19:17:53.630865",
+      "action": "DSR_ACCESS",
+      "details": "Talep işlendi: DSR-20260114191753-8a386d94",
+      "user": "Ahmet Yılmaz"
+    },
+    {
+      "timestamp": "2026-01-14T19:17:53.631862",
+      "action": "DSR_PORTABILITY",
+      "details": "Talep işlendi: DSR-20260114191753-dc455b00",
+      "user": "Ahmet Yılmaz"
+    }
+  ]
+}
